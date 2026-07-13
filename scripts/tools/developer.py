@@ -1,7 +1,9 @@
 from banner import show_banner
+from creators.creator_registry import CREATORS
+from health.health_check import run_health_check
+from inspector.inspector import run as run_inspector
 from menu import show_menu
 from module import create_module
-from health.health_check import run_health_check
 
 
 def main():
@@ -14,7 +16,12 @@ def main():
 
         choice = input("Select Option : ")
 
-        if choice == "2":
+        if choice == "1":
+            name = input("Feature Name : ")
+            CREATORS["feature"].create(name)
+            input("Press Enter...")
+
+        elif choice == "2":
 
             create_module()
 
@@ -29,6 +36,12 @@ def main():
         elif choice == "7":
 
             break
+
+        elif choice == "8":
+
+            run_inspector()
+
+            input("Press Enter...")
 
         else:
 

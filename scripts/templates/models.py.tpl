@@ -1,0 +1,3 @@
+class {{MODULE}}Model:
+
+    pass

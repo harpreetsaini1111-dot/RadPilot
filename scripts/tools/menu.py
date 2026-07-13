@@ -6,5 +6,6 @@ def show_menu():
     print("4. Create UI Window")
     print("5. Create Test")
     print("6. Project Health")
+    print("8. Project Inspector")
     print("7. Exit")
     print()

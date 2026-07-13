@@ -50,6 +50,16 @@ class Kernel:
 
         logger.info("Kernel initialized.")
 
+        print("Kernel initialized.")
+
+        print()
+        print("Registered Services")
+        for name in self.registry.names():
+            print(f"  ✓ {name}")
+        print()
+        print(f"Total Services : {self.registry.count()}")
+        print()
+
         print("Kernel Ready.")
 
     # --------------------------------------------------------
