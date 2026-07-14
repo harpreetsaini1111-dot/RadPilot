@@ -1,8 +1,5 @@
 @echo off
-title RadPilot Developer Toolkit
+cd /d "%~dp0.."
 
-cd /d "%~dp0"
-
-py tools\developer.py
-
+py scripts\tools\builder.py
 pause
